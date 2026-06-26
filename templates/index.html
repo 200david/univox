@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>UNIVOX 0.4</title>
+</head>
+<body>
+
+<h1>UNIVOX 0.4</h1>
+
+<form method="POST" action="/translate">
+
+    <textarea name="text" rows="5" cols="40"
+    placeholder="Écris ton texte ici..."></textarea>
+
+    <br><br>
+
+    <select name="direction">
+        <option value="fr-en">Français → Anglais</option>
+        <option value="en-fr">Anglais → Français</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Traduire</button>
+
+</form>
+
+<h2>Résultat :</h2>
+<p>{{ result }}</p>
+
+</body>
+</html>

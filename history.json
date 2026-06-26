@@ -1,0 +1,10 @@
+[
+    {
+        "text": "bonsoirs monsieur",
+        "result": "good evening sir"
+    },
+    {
+        "text": "bonjour",
+        "result": "Good morning"
+    }
+]
