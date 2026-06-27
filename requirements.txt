@@ -1,1 +1,3 @@
-
+flask
+deep-translator
+gunicorn==21.2.0
